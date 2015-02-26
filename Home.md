@@ -8,11 +8,9 @@ In the home view users are presented with a list of recent photo and text survey
 Here is an itemized list of the Home view features:
    * [x] Show the latest posts
    * [x] Pull down refresh
-   * [x] Infinte scroll
+   * [x] Infinite scroll
    * [x] Click on a user's image to go to their profile page
    * [x] Click on survey to go to the detail page to vote
-   * [ ] Ability to filter
-   * [ ] Ability to vote from this view
 
 ### Detail View
 In the detail view users will be able to view survey details in long form.  View survey answers, results and comments.  Users will also be able to vote in this view while their results are interactively entered into view.
@@ -23,13 +21,7 @@ Here is an itemized list of the Detail view features:
    * [x] Ability to vote from this view
    * [x] Show Photo and Text Surveys in long form
    * [x] View any comments made to the Survey
-
-
-### Comment View
-This view allows users to add a comment to a particlar cell.
-
-Here is an itemized list of the Detail view features:
-   * [x] Enter text to comment on a Survey
+   * [x] Be able to compose and add a comment to the Survey
 
 ### Compose
 In the compose view the user will be able to create compelling surveys to be posted to the Surv network.  Ask those tough question representing answers as text or photos.
@@ -40,8 +32,6 @@ Here is an itemized list of the Compose view features:
    * [x] Animated step by step as you fill in
    * [x] Ability to do photo surveys
    * [x] Integrated with camera and photo library
-   * [ ] Add more photos to survey (limit 4)
-   * [ ] Ability to make anonymous
 
 ### Profile
 In the profile view users will be able to view user detail information and surveys created by the user.
