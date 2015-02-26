@@ -1,5 +1,3 @@
- #Surv
-
 ## Description
 
 Surv is the ultimate way to poll the entire Surv network with a quick and easy text or photo survey.
