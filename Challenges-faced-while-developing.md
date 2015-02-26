@@ -1,6 +1,3 @@
-# Surv
-
-## Challenges faced while developing
    * Custom views. We had autolayout problems when programmtically inserting views into a view contained in a uitableview cell.
    * Animation - trying to figure out where things were on the screen.  Trying to limit animations to certain screens.
    * UI Changes - Started out with tab navigation, to header navigation
